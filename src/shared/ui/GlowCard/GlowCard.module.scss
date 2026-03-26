@@ -1,0 +1,26 @@
+.cardWrapper {
+    position: relative;
+    width: 100%;
+}
+
+.cardContent {
+    position: relative;
+
+    padding: var(--spacing-24);
+    border: 1px solid rgb(255, 255, 255, 0.1);
+    border-radius: 40px;
+
+    background: linear-gradient(145deg, rgb(15, 23, 42, 0.9), rgb(10, 10, 20, 0.95));
+    backdrop-filter: blur(var(--blur-lg));
+    box-shadow: 0 25px 50px rgb(0, 0, 0, 0.5);
+}
+
+@keyframes gradient-shift {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}

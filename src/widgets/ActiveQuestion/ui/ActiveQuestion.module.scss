@@ -1,0 +1,65 @@
+.ActiveQuestion {
+	position: fixed;
+	z-index: 1000;
+	inset: 0;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	padding: 20px;
+}
+
+.overlay {
+	position: absolute;
+	inset: 0;
+	background: rgb(0, 0, 0, 0.92);
+	backdrop-filter: blur(6px);
+}
+
+.content {
+	position: relative;
+	z-index: 1;
+	width: 100%;
+	max-width: 860px;
+}
+
+.controls {
+	min-height: 140px;
+}
+
+.buzzerSection,
+.answerSection {
+	border: 1px solid rgb(255, 215, 0, 0.2);
+	border-radius: var(--radius-16);
+	text-align: center;
+	background: rgb(255, 255, 255, 0.04);
+}
+
+.feedbackOverlay {
+	pointer-events: none;
+
+	position: absolute;
+	z-index: 10;
+	inset: 0;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	border-radius: 0;
+}
+
+.feedbackCorrect {
+	background: rgb(34, 197, 94, 0.25);
+}
+
+.feedbackIncorrect {
+	background: rgb(239, 68, 68, 0.25);
+}
+
+.feedbackText {
+	font-size: 56px;
+	font-weight: 900;
+	text-shadow: 0 0 40px currentcolor;
+}

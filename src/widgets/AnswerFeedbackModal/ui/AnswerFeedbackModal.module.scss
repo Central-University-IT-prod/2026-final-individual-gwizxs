@@ -1,0 +1,74 @@
+.overlay {
+	position: fixed;
+	z-index: 2000;
+	inset: 0;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	padding: var(--spacing-24);
+
+	background: var(--overlay-color);
+	backdrop-filter: blur(var(--blur-md));
+}
+
+.card {
+	position: relative;
+
+	overflow: hidden;
+
+	width: 100%;
+	max-width: 520px;
+	padding: var(--spacing-32) 28px var(--spacing-24);
+	border-radius: var(--radius-24);
+
+	background: linear-gradient(135deg, rgb(20, 20, 40, 0.95), rgb(10, 10, 30, 0.95));
+	box-shadow: 0 20px 60px var(--overlay-color);
+}
+
+.correct {
+	border-top: 4px solid #22c55e;
+}
+
+.incorrect {
+	border-top: 4px solid #ef4444;
+}
+
+.header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 20px;
+}
+
+.answerBlock {
+	margin-bottom: var(--spacing-8);
+	color: var(--white);
+	text-align: center;
+}
+
+.lottieBlock {
+	position: relative;
+	display: flex;
+	justify-content: center;
+}
+
+.playerAvatar {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	width: 56px;
+	height: 56px;
+	border: 3px solid;
+	border-radius: 50%;
+
+	font-size: var(--font-size-h1);
+	font-weight: var(--font-weight-h1);
+	color: var(--white);
+}
+
+.hint {
+	opacity: var(--opacity-disabled);
+}

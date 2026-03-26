@@ -1,0 +1,8 @@
+{
+  "*.{ts,tsx}": [
+    "eslint --fix"
+  ],
+  "*.{css,scss}": [
+    "stylelint --fix --allow-empty-input"
+  ]
+}

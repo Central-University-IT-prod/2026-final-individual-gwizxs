@@ -1,0 +1,20 @@
+.betStep {
+	width: 100%;
+	max-width: 600px;
+	padding: var(--spacing-32);
+}
+
+.header {
+	font: var(--font-xl-redesigned);
+	color: var(--white);
+	text-shadow: 0 0 20px rgb(255, 255, 255, 0.4);
+}
+
+.inputWrapper {
+	width: 100%;
+	margin: var(--spacing-16) 0;
+}
+
+.input {
+	width: 100%;
+}

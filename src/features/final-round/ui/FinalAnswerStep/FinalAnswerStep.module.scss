@@ -1,0 +1,30 @@
+.answerStep {
+	width: 100%;
+	max-width: 700px;
+	padding: var(--spacing-32);
+}
+
+.header {
+	font: var(--font-xxl-redesigned);
+}
+
+.topBar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	padding-bottom: var(--spacing-16);
+	border-bottom: 1px solid rgb(255, 255, 255, 0.1);
+}
+
+.timer {
+	font-family: monospace;
+	font-size: 2rem;
+}
+
+.questionText {
+	font-size: 1.8rem;
+	line-height: 1.4;
+	color: var(--white);
+	text-shadow: 0 0 10px rgb(255, 255, 255, 0.2);
+}

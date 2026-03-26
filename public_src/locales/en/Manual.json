@@ -1,0 +1,52 @@
+{
+	"title": "Manual",
+	"badge": "ONBOARDING",
+	"slides": {
+		"setup": {
+			"label": "Setup & Start",
+			"p1": "Played by <1>3 players</1> on the same computer.",
+			"p2": "Each player enters their name and gets a <1>button key</1> (A, L, space, etc.).",
+			"p3": "Starting score for everyone is <1>0</1>.",
+			"p4": "Two main rounds + final. Round 1 questions are <1>100–500</1>, Round 2 — <1>200–1,000</1>.",
+			"p5": "Player 1 chooses first. Round 2 starts with the player with the lowest score."
+		},
+		"normal": {
+			"label": "Normal Question",
+			"p1": "Selecting a cell reveals the question and starts a <1>30-second timer</1>.",
+			"p2": "Any player can press their key to answer. First to press gets the turn.",
+			"p3": "<1>Correct</1> => +points, right to pick the next cell.",
+			"p4": "<1>Incorrect</1> => −points, other players can press their key to answer.",
+			"p5": "If nobody answers in 30s or everyone is wrong — the question closes, turn stays."
+		},
+		"cat": {
+			"label": "Cat in the Bag",
+			"p1": "A surprise question. Players <1>don't know</1> where it hides. <1>2 Cats</1> per round.",
+			"p2": "The player who opens the cell <1>passes the question</1> to any other player.",
+			"p3": "A <1>separate category</1> is announced, different from the board.",
+			"p4": "The receiver makes a bet: R1 — <1>100 or 500</1>, R2 — <1>200 or 1,000</1>.",
+			"p5": "Only the receiver answers. Correct => +bet, Incorrect => −bet.",
+			"p6": "The right to pick the next cell goes to the player who received the Cat."
+		},
+		"auction": {
+			"label": "Auction",
+			"p1": "A hidden question. <1>2 Auctions</1> per round.",
+			"p2": "Players place bets in turns. Minimum — <1>cell value</1>, maximum — <1>full score</1>.",
+			"p3": "<1>All-in</1> — betting the entire score. Can only be beaten by another all-in.",
+			"p4": "The player with the highest bet answers. Correct => +bet, Incorrect => -bet.",
+			"p5": "The right to pick next stays with the answering player."
+		},
+		"final": {
+			"label": "Final Round",
+			"p1": "Players with a <1>positive score</1> after Round 2 participate.",
+			"p2": "The final category is announced. Each makes a <1>secret bet</1> (from 1 to their score).",
+			"p3": "Players answer <1>one by one</1> — others look away.",
+			"p4": "Timer — <1>60 seconds</1>. Question and answer hide after responding.",
+			"p5": "When everyone has answered — results are revealed. Highest score wins."
+		}
+	},
+	"controls": {
+		"prev": "Previous",
+		"next": "Next",
+		"slide": "Slide {{current}}"
+	}
+}

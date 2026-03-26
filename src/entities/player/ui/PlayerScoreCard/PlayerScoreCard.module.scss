@@ -1,0 +1,156 @@
+.PlayerScoreCard {
+	position: relative;
+
+	display: flex;
+	gap: var(--spacing-12);
+	align-items: center;
+
+	padding: var(--spacing-12) var(--spacing-12);
+	border: 2px solid transparent;
+	border-radius: var(--radius-24);
+
+	background: linear-gradient(135deg, rgb(10, 10, 30, 0.8), rgb(20, 20, 40, 0.8));
+
+	transition: all var(--duration-base) ease;
+
+	&.active {
+		transform: scale(1.05);
+		border-color: var(--gold-bright);
+		box-shadow: 0 0 20px rgb(255, 215, 0, 0.4);
+	}
+
+	&.buzzer {
+		animation: buzzer-pulse var(--duration-slow) ease infinite;
+	}
+}
+
+.avatar {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+
+	width: 48px;
+	height: 48px;
+	border: 2px solid;
+
+	font-size: 22px;
+	font-weight: var(--font-weight-h1);
+	text-shadow: 0 2px 4px rgb(0, 0, 0, 0.3);
+
+	background: rgb(255, 255, 255, 0.05);
+
+	&.glowEffect {
+		box-shadow: 0 0 12px currentcolor, inset 0 0 8px currentcolor;
+	}
+}
+
+.frameCircle {
+	border-radius: 50%;
+}
+
+.frameSquare {
+	border-radius: var(--radius-12);
+}
+
+.frameHexagon {
+	border-radius: 0;
+	clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+.info {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 2px;
+
+	min-width: 0;
+}
+
+.name {
+	overflow: hidden;
+
+	font-size: var(--font-size-caption);
+	font-weight: var(--font-weight-h2);
+	color: var(--text-primary);
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.scoreWrapper {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+}
+
+.score {
+	font-size: 20px;
+	font-weight: var(--font-weight-h1);
+	color: var(--gold-bright);
+}
+
+.devScoreBtn {
+	cursor: pointer;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	width: 20px;
+	height: 20px;
+	border: none;
+	border-radius: var(--radius-4);
+
+	font-size: var(--font-size-caption);
+	font-weight: bold;
+	color: var(--white);
+
+	background: rgb(255, 255, 255, 0.1);
+	
+	&:hover {
+		background: rgb(255, 255, 255, 0.2);
+	}
+}
+
+.rightCol {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-4);
+	align-items: center;
+}
+
+.keyHint {
+	font-size: var(--font-size-s);
+	font-weight: var(--font-weight-h2);
+	color: rgb(255, 255, 255, 0.4);
+}
+
+.coins {
+	display: flex;
+	gap: 3px;
+	align-items: center;
+
+	font-size: var(--font-size-s);
+	font-weight: var(--font-weight-h2);
+	color: rgb(255, 215, 0, 0.7);
+}
+
+.buzzerIndicator {
+	color: var(--gold-bright);
+	animation: bounce var(--duration-slow) ease infinite;
+}
+
+@keyframes buzzer-pulse {
+	0%, 100% {
+		box-shadow: 0 0 20px rgb(255, 215, 0, 0.6);
+	}
+
+	50% {
+		box-shadow: 0 0 40px rgb(255, 215, 0, 0.9);
+	}
+}
+
+@keyframes bounce {
+	0%, 100% { transform: translateY(0); }
+	50% { transform: translateY(-4px); }
+}

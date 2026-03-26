@@ -1,0 +1,6 @@
+{
+  "Имя игрока": "Player name",
+  "Имя должно быть от 1 до 15 символов": "Name must be 1 to 15 characters long",
+  "Ошибка": "Error",
+  "Эта клавиша уже используется другим игроком": "This key is already used by another player"
+}

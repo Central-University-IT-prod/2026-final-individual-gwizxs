@@ -1,0 +1,47 @@
+.GameHeader {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	padding: 20px var(--spacing-32);
+	border-bottom: 2px solid var(--gold-primary);
+
+	background: linear-gradient(135deg, rgb(10, 10, 30, 0.95), rgb(20, 20, 40, 0.95));
+	backdrop-filter: blur(10px);
+}
+
+.roundInfo {
+	display: flex;
+	align-items: center;
+}
+
+.roundBadge {
+	padding: var(--spacing-12) var(--spacing-24);
+	border: 2px solid var(--gold-primary);
+	border-radius: var(--radius-16);
+
+	font-size: var(--font-size-h1);
+	font-weight: var(--font-weight-h1);
+	color: var(--gold-bright);
+	text-shadow: 0 0 12px rgb(255, 215, 0, 0.5);
+
+	background: linear-gradient(135deg, rgb(255, 215, 0, 0.2), rgb(218, 165, 32, 0.2));
+}
+
+.playersList {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+@media (width <= 1024px) {
+	.GameHeader {
+		flex-direction: column;
+		gap: var(--spacing-16);
+		padding: var(--spacing-16);
+	}
+
+	.roundBadge {
+		padding: 10px 20px;
+		font-size: 20px;
+	}
+}

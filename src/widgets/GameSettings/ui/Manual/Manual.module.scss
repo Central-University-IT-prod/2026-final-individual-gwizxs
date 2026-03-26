@@ -1,0 +1,177 @@
+.modalContent {
+	border: 1px solid rgb(255, 255, 255, 0.1);
+	border-radius: 40px;
+	background: var(--bg-color);
+}
+
+.modalHeader {
+	padding: var(--spacing-24) var(--spacing-24) var(--spacing-16) var(--spacing-24);
+	background: var(--bg-color);
+}
+
+.modalBody {
+	padding: 0 var(--spacing-24) var(--spacing-24) var(--spacing-24);
+}
+
+.title {
+	font-size: var(--font-size-h1);
+	font-weight: var(--font-weight-h1);
+	color: var(--yellow);
+	letter-spacing: 1px;
+}
+
+.carousel {
+	user-select: none;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.slide {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-16);
+	min-height: 260px;
+}
+
+.slideHeader {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+}
+
+.slideIcon {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	color: var(--yellow);
+}
+
+.slideLabel {
+	font-size: var(--font-size-h2);
+	font-weight: var(--font-weight-h1);
+	color: var(--yellow);
+	letter-spacing: 0.5px;
+}
+
+.slideBody {
+	font-size: var(--font-size-caption);
+	line-height: 1.8;
+	color: var(--text-color-secondary);
+
+	ul {
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
+
+		margin: 0;
+		padding-left: 18px;
+	}
+
+	strong {
+		font-weight: var(--font-weight-h2);
+		color: var(--white);
+	}
+}
+
+.controls {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.arrow {
+	cursor: pointer;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	width: 36px;
+	height: 36px;
+	border: 1px solid rgb(255, 255, 255, 0.12);
+	border-radius: 50%;
+
+	color: var(--white);
+
+	background: transparent;
+
+	transition: all 0.2s;
+
+	&:hover:not(:disabled) {
+		border-color: var(--yellow);
+		color: var(--yellow);
+		background: rgb(255, 200, 0, 0.08);
+	}
+
+	&:disabled {
+		cursor: default;
+		opacity: 0.25;
+	}
+}
+
+.dots {
+	display: flex;
+	gap: var(--spacing-8);
+	align-items: center;
+}
+
+.dot {
+	cursor: pointer;
+
+	width: 8px;
+	height: 8px;
+	padding: 0;
+	border: none;
+	border-radius: 50%;
+
+	background: rgb(255, 255, 255, 0.2);
+
+	transition: all 0.2s;
+
+	&:hover {
+		background: rgb(255, 255, 255, 0.4);
+	}
+}
+
+.dotActive {
+	width: 24px;
+	border-radius: var(--radius-4);
+	background: var(--yellow);
+}
+
+.badgeCat {
+	display: inline-flex;
+	gap: 5px;
+	align-items: center;
+
+	padding: 2px var(--spacing-12);
+	border: 1px solid rgb(255, 200, 0, 0.3);
+	border-radius: 20px;
+
+	font-size: var(--font-size-caption);
+	font-weight: var(--font-weight-h1);
+	color: var(--yellow);
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+
+	background: rgb(255, 200, 0, 0.12);
+}
+
+.badgeAuction {
+	display: inline-flex;
+	gap: 5px;
+	align-items: center;
+
+	padding: 2px var(--spacing-12);
+	border: 1px solid rgb(0, 200, 255, 0.3);
+	border-radius: 20px;
+
+	font-size: var(--font-size-caption);
+	font-weight: var(--font-weight-h1);
+	color: #5ce0ff;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+
+	background: rgb(0, 200, 255, 0.1);
+}

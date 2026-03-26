@@ -1,0 +1,19 @@
+.QuestionTimer {
+	width: 100%;
+}
+
+.bar {
+	transition: value 1s linear;
+}
+
+.lowTime {
+	/* stylelint-disable-next-line selector-pseudo-class-no-unknown */
+	:global(.mantine-Progress-bar) {
+		animation: timer-pulse 1s ease infinite;
+	}
+}
+
+@keyframes timer-pulse {
+	0%, 100% { opacity: 1; }
+	50% { opacity: 0.6; }
+}

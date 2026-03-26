@@ -1,0 +1,10 @@
+.FinalRoundPage {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-24);
+	align-items: center;
+	justify-content: center;
+
+	min-height: 100vh;
+	padding: var(--spacing-32);
+}

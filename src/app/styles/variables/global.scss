@@ -1,0 +1,123 @@
+@import 'https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap';
+
+:root {
+    // Font Family
+    --font-family-main: 'Montserrat', sans-serif;
+    --font-family-text-redesigned: var(--font-family-main);
+    --font-family-header-redesigned: var(--font-family-main);
+
+    // Typography - Montserrat
+    --font-size-h1: 24px;
+    --font-weight-h1: 700;
+    --font-h1: var(--font-weight-h1) var(--font-size-h1) var(--font-family-main);
+    --font-size-h2: 18px;
+    --font-weight-h2: 600;
+    --font-h2: var(--font-weight-h2) var(--font-size-h2) var(--font-family-main);
+    --font-size-body: 16px;
+    --font-weight-body: 400;
+    --font-body: var(--font-weight-body) var(--font-size-body) var(--font-family-main);
+    --font-size-caption: 14px;
+    --font-weight-caption: 300;
+    --font-caption: var(--font-weight-caption) var(--font-size-caption) var(--font-family-main);
+
+    // Typography - System (legacy)
+    --font-size-s: 12px;
+    --font-line-s: 20px;
+    --font-s: var(--font-size-s) / var(--font-line-s) var(--font-family-main);
+    --font-size-m: 16px;
+    --font-line-m: 24px;
+    --font-m: var(--font-size-m) / var(--font-line-m) var(--font-family-main);
+    --font-size-l: 24px;
+    --font-line-l: 32px;
+    --font-l: var(--font-size-l) / var(--font-line-l) var(--font-family-main);
+    --font-size-xl: 32px;
+    --font-line-xl: 40px;
+    --font-xl: var(--font-size-xl) / var(--font-line-xl) var(--font-family-main);
+    --font-size-xxl: 48px;
+    --font-line-xxl: 56px;
+    --font-xxl: var(--font-size-xxl) / var(--font-line-xxl) var(--font-family-main);
+    --font-size-xxxl: 64px;
+    --font-line-xxxl: 72px;
+    --font-xxxl: var(--font-size-xxxl) / var(--font-line-xxxl) var(--font-family-main);
+
+    // Spacing (number-based)
+    --spacing-4: 4px;
+    --spacing-8: 8px;
+    --spacing-12: 12px;
+    --spacing-16: 16px;
+    --spacing-24: 24px;
+    --spacing-32: 32px;
+    --spacing-48: 48px;
+    --spacing-64: 64px;
+    --spacing-96: 96px;
+
+    // Radius (number-based)
+    --radius-4: 4px;
+    --radius-8: 8px;
+    --radius-12: 12px;
+    --radius-16: 16px;
+    --radius-24: 24px;
+    --radius-32: 32px;
+    --radius-full: 9999px;
+    --radius-abstract: 40% 60% 60% 40% / 50% 30% 70% 50%;
+
+    // Layout
+    --navbar-height: 4rem;
+    --tab-bar-size: 60px;
+    --navbar-size: 90px;
+    --navbar-base-height: 90px;
+    --total-navbar-height: calc(var(--navbar-base-height) + env(safe-area-inset-top));
+    --primary-stroke: #1C1C1C;
+    --tb-padding: 90px;
+    --header-challenge-height: 32px;
+
+    // z-Индексы
+    --modal-z-index: 1000;
+    --overlay-z-index: 100;
+    --z-fixed: 10;
+
+    // Animation & Transitions
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: 600ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+    --ease-out: cubic-bezier(0, 0, 0.2, 1);
+    --ease-in: cubic-bezier(0.4, 0, 1, 1);
+    --ease-spring: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --duration-fast: 150ms;
+    --duration-base: 300ms;
+    --duration-slow: 500ms;
+    --duration-slower: 800ms;
+
+    // Backdrop blur
+    --blur-sm: 4px;
+    --blur-md: 8px;
+    --blur-lg: 16px;
+    --blur-xl: 24px;
+
+    // Opacity levels
+    --opacity-disabled: 0.5;
+    --opacity-hover: 0.8;
+    --opacity-pressed: 0.6;
+    --opacity-overlay: 0.6;
+
+    // Базовые цвета
+    --white: #fff;
+    --overlay-color: rgb(0, 0, 0, 0.6);
+    --red: #ff5d5d;
+    --red-light: #fa4d56;
+    --red-dark: #B42020;
+    --orange: #ff862e;
+    --yellow: #ffcc67;
+    --purple: #8b30ff;
+    --cyan: #4eb4ff;
+    --green: #abdb9f;
+
+    // Redesigned fonts
+    --font-s-redesigned: var(--font-size-s) / var(--font-line-s) var(--font-family-text-redesigned);
+    --font-m-redesigned: var(--font-size-m) / var(--font-line-m) var(--font-family-text-redesigned);
+    --font-l-redesigned: var(--font-size-l) / var(--font-line-l) var(--font-family-header-redesigned);
+    --font-xl-redesigned: var(--font-size-xl) / var(--font-line-xl) var(--font-family-header-redesigned);
+    --font-xxl-redesigned: var(--font-size-xxl) / var(--font-line-xxl) var(--font-family-header-redesigned);
+}

@@ -1,0 +1,54 @@
+.modalContent {
+    border: none;
+    border-radius: 40px;
+    background: var(--bg-color);
+}
+
+.modalHeader {
+    padding: 20px 24px 0;
+    background: transparent;
+}
+
+.modalBody {
+    padding: 16px 24px 24px;
+}
+
+.modalTitle {
+    font-size: 20px;
+    font-weight: var(--font-weight-h1);
+    color: var(--accent-color);
+    letter-spacing: 0.5px;
+}
+
+.overviewSection {
+    padding: 14px 20px;
+    border-radius: 28px;
+    background: var(--card-bg);
+}
+
+.divider {
+    width: 1px;
+    height: 40px;
+    opacity: 0.2;
+    background: var(--tertiary-text-color);
+}
+
+
+.matchesScroll {
+    overflow-y: auto;
+    max-height: 55vh;
+    padding-right: 4px;
+
+    &::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    &::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        border-radius: 4px;
+        background: var(--tertiary-text-color);
+    }
+}

@@ -1,0 +1,97 @@
+.StatisticsListItem {
+	padding: 12px 14px;
+	border-radius: 20px;
+	background: var(--card-bg);
+}
+
+.icon {
+	color: var(--tertiary-text-color);
+}
+
+.accordionItem {
+	border: none;
+	background: transparent;
+}
+
+.accordionControl {
+	padding: 6px 8px;
+	border-radius: 12px;
+
+	&:hover {
+		background: rgb(255, 255, 255, 0.04);
+	}
+}
+
+.accordionPanel {
+	padding: 0 4px;
+}
+
+.tableWrapper {
+	overflow-x: auto;
+}
+
+.table {
+	border-collapse: collapse;
+	width: 100%;
+	font-size: 13px;
+}
+
+.tableHead {
+	th {
+		padding: 6px 10px;
+		border-bottom: 1px solid rgb(255, 255, 255, 0.06);
+
+		font-weight: 500;
+		color: var(--tertiary-text-color);
+		text-align: center;
+
+		&:first-child {
+			text-align: left;
+		}
+	}
+}
+
+.tableRow {
+	td {
+		padding: 7px 10px;
+		border-bottom: 1px solid rgb(255, 255, 255, 0.04);
+	}
+
+	&:last-child td {
+		border-bottom: none;
+	}
+}
+
+.playerCell {
+	text-align: left !important;
+}
+
+.playerMeta {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.avatarImg {
+	flex-shrink: 0;
+
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+
+	object-fit: cover;
+}
+
+.avatarFallback {
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+
+	font-size: 11px;
+	font-weight: 700;
+}

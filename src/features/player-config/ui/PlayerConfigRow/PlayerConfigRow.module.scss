@@ -1,0 +1,35 @@
+.playerRow {
+    display: flex;
+    gap: var(--spacing-16);
+    align-items: center; 
+    transition: all var(--duration-base) ease;
+    
+    &[data-color="cyan"] { --player-color: var(--cyan); }
+    &[data-color="magenta"] { --player-color: var(--purple); }
+    &[data-color="gold"] { --player-color: var(--yellow); }
+}
+
+.avatarWrapper {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.inputWrapper {
+    position: relative;
+    display: flex;
+    flex: 1;
+    align-items: center;
+}
+
+.nameInput {
+    width: 100%;
+    padding-right: var(--spacing-64) !important; 
+}
+
+.keybindWrapper {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    right: var(--spacing-12);
+    transform: translateY(-50%);
+}

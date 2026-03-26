@@ -1,0 +1,45 @@
+.AnswerInput {
+	position: relative;
+
+	display: flex;
+	gap: var(--spacing-16);
+
+	width: 100%;
+	max-width: 600px;
+	margin: 0 auto;
+}
+
+.devAnswer {
+	position: fixed;
+	z-index: 9999;
+	top: 100px;
+	right: 0;
+
+	max-width: 400px;
+	padding: var(--spacing-12) var(--spacing-24);
+	border: 2px solid #f44;
+	border-right: none;
+	border-radius: var(--radius-12) 0 0 var(--radius-12);
+
+	font-size: var(--font-size-caption);
+	font-weight: var(--font-weight-h1);
+	color: #f44;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	overflow-wrap: break-word;
+
+	background: rgb(20, 10, 40, 0.95);
+	box-shadow: -4px 4px 24px var(--overlay-color);
+
+	animation: slide-in-dev var(--duration-slow) cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+@keyframes slide-in-dev {
+	from {
+		transform: translateX(100%);
+	}
+
+	to {
+		transform: translateX(0);
+	}
+}

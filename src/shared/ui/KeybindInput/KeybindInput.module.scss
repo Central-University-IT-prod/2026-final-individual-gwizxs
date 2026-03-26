@@ -1,0 +1,74 @@
+.keybindInput {
+    cursor: pointer;
+
+    min-width: 40px;
+    padding: var(--spacing-4) var(--spacing-8);
+    border: 1px solid rgb(107, 114, 128, 0.5);
+    border-radius: 40px;
+
+    font-size: var(--font-size-s);
+    font-weight: var(--font-weight-h1);
+    color: #d1d5db;
+    text-align: center;
+
+    background: #1f2937;
+    box-shadow: 0 2px 4px rgb(0, 0, 0, 0.3);
+
+    transition: all var(--duration-base) ease;
+
+    &.listening {
+        animation: pulse 1s ease-in-out infinite;
+    }
+}
+
+.cyan {
+    &.listening {
+        border-color: var(--cyan);
+        box-shadow: 0 0 15px rgb(78, 180, 255, 0.3); 
+    }
+}
+
+.magenta {
+    &.listening {
+        border-color: var(--purple);
+        box-shadow: 0 0 15px rgb(139, 48, 255, 0.3); 
+    }
+}
+
+.gold {
+    &.listening {
+        border-color: var(--yellow);
+        box-shadow: 0 0 15px rgb(255, 204, 103, 0.3); 
+    }
+}
+
+.orange {
+    &.listening {
+        border-color: var(--orange);
+        box-shadow: 0 0 15px rgb(255, 134, 46, 0.3); 
+    }
+}
+
+.green {
+    &.listening {
+        border-color: var(--green);
+        box-shadow: 0 0 15px rgb(171, 219, 159, 0.3); 
+    }
+}
+
+.red {
+    &.listening {
+        border-color: var(--red);
+        box-shadow: 0 0 15px rgb(255, 93, 93, 0.3); 
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: var(--opacity-disabled);
+    }
+}

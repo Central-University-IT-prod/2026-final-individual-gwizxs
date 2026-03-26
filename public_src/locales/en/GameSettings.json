@@ -1,0 +1,21 @@
+{
+  "Настройки": "Settings",
+  "Справка": "Help",
+  "Звук": "Sound",
+  "Громкость": "Volume",
+  "Язык": "Language",
+  "Русский": "Russian",
+  "English": "English",
+  "Руководство будет доступно скоро...": "The manual will be available soon...",
+  "Dev Mode": "Dev Mode",
+  "devScoreEditing": "Score Editing",
+  "devScoreEditingDesc": "Manually change player scores during the game",
+  "devSkipRound": "Skip Round",
+  "devSkipRoundDesc": "Instantly skip any question or round",
+  "devQuestionBadges": "Question Badges",
+  "devQuestionBadgesDesc": "Show question type and value on the card",
+  "devAnswerHint": "Answer Hint",
+  "devAnswerHintDesc": "Show the correct answer directly on screen",
+  "devCoinEditing": "Coin Editing",
+  "devCoinEditingDesc": "Change player coin amounts in the shop"
+}
